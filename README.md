@@ -29,7 +29,6 @@ Smart-Calculator/
 │
 ├── main.c
 ├── README.md
-└── calculator.exe
 ```
 
 ## 💻 How to Run
